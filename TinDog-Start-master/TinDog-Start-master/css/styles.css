@@ -1,0 +1,122 @@
+#title{
+  background-color: #ff4c68;
+}
+
+body{
+  font-family: "Sofia", sans-serif;
+}
+
+h1{
+  font-family: "Montserrat-Black";
+  font-size: 3.5rem;
+  line-height: 1.5;
+  color: white;
+}
+
+h2{
+  font-size: 3rem;
+  line-height: 1.5;
+}
+
+.container-fluid{
+  padding: 3% 15%;
+  padding-bottom: 90px;
+}
+
+
+
+/*Navigation Bar*/
+
+.navbar{
+  padding:0 0 4.5rem;
+}
+
+.nav-item{
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+.navbar-brand{
+  font-family: "Ubentu";
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.nav-link{
+  font-size: 30px;
+}
+
+/*Download Buttons*/
+
+.download-buttons{
+  margin: 5% 3% 5% 0;
+}
+
+/*Title image*/
+
+.title-image{
+  width: 60%;
+  transform: rotate(25deg);
+  z-index: 1;
+  position: absolute;
+}
+
+/*testimonial section*/
+
+#testimonials{
+  text-align: center;
+  background-color: #ef8172;
+  color: white;
+}
+
+.carousel-item{
+    padding: 7% 15%;
+}
+
+#features{
+  text-align: center;
+  background-color: white;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 20px
+}
+
+.testimonial-image{
+  border-radius: 100px;
+  text-align: center;
+  width: 13%;
+}
+
+#press{
+  background-color: #ef8172;
+  text-align: center;
+  padding-bottom: 3%;
+
+}
+
+.press-logo{
+  width: 13%;
+  margin: 20px 20px 50px
+}
+
+#pricing{
+  background-color: white;
+  padding-top: 10px;
+  padding-left: 20px;
+  text-align: center;
+}
+
+#cta{
+  padding-left: 20px;
+  text-align: center;
+}
+
+#footer{
+  text-align: center;
+}
+
+@media (max-width: 1028px;) {
+  .title-image{
+    position: static;
+  }
+}
